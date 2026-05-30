@@ -1,0 +1,103 @@
+/* ==========================================================================
+   10. Multi-Tier Media Queries Layer
+   ========================================================================== */
+
+/* Laptop & Large Viewport Parameters (Under 1024px) */
+@media (max-width: 1024px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .hero-text h1 {
+        font-size: 3.2rem;
+    }
+}
+
+/* Tablet Resolution Configuration (Under 768px) */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 30px;
+        position: relative;
+    }
+
+    /* Vertical Navigation Conversion */
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none; /* Controlled interactively by js/script.js */
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #141e30;
+        border-bottom: 1px solid var(--border-glass);
+        padding: 20px 0;
+        box-shadow: var(--shadow-premium);
+    }
+
+    .nav-links.active {
+        display: block;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-text h3 {
+        font-size: 1.4rem;
+    }
+
+    /* 2D Layout Collapse Rules */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: 0 auto 50px auto;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .glass-card {
+        padding: 25px;
+    }
+}
+
+/* Mobile Screen Scaling (Under 480px) */
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline-dot {
+        left: -31px;
+    }
+}

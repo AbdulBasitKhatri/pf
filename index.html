@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Basit | Fully Interactive Portfolio Application</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <h2><span>Abdul</span> Basit</h2>
+        </div>
+        
+        <div class="nav-controls">
+            <button id="theme-toggle" title="Switch View Mode">
+                <i class="fas fa-moon"></i> <span class="theme-text">Dark Mode</span>
+            </button>
+            
+            <div class="menu-btn" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h5>Welcome to my Engineering Space</h5>
+                <h1>Hi, I am <span>Abdul Basit</span></h1>
+                
+                <h2 class="typing-text"></h2>
+                
+                <p>Founder of Cortesa Labs and Co-Lead of Tecverse. Specializing in high-performance full-stack architectures, deep machine learning models, and computer vision systems.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Explore Work <i class="fas fa-arrow-right"></i></a>
+                    <a href="assets/cv.pdf" class="btn btn-secondary" download><i class="fas fa-download"></i> Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="main-container">
+        <section id="about" class="about-section glass-card reveal">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-bio">
+                    <p>I am a Software Engineering student at Sindh Madressatul Islam University (SMIU). Guided by an adaptive research-driven tech engineering approach, I develop reliable code environments designed to keep workloads fast and accessible.</p>
+                    <p>Over the past four years, I have actively combined my engineering projects with instructional tracking, creating workflows to mentor peers through foundational algorithms, technical data structures, and computer vision operations.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-item"><i class="fas fa-university"></i> <span>SMIU Student (BSE-23F-045)</span></div>
+                    <div class="highlight-item"><i class="fas fa-flask"></i> <span>Founder, Cortesa Labs</span></div>
+                    <div class="highlight-item"><i class="fas fa-users"></i> <span>Co-Lead, Tecverse Technical Community</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section glass-card reveal">
+            <div class="section-header">
+                <h2>Technical Proficiency</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Artificial Intelligence & Computer Vision (PyTorch, OpenCV)</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 92%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Backend Architectures (Flask, FastAPI, PHP)</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 88%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Database Design (PostgreSQL, MongoDB, SQLite)</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Cybersecurity & Automation Testing</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section reveal">
+            <div class="section-header">
+                <h2>Projects Gallery</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Systems</button>
+                <button class="filter-btn" data-filter="ml-ai">ML & AI</button>
+                <button class="filter-btn" data-filter="web-app">Web Apps</button>
+                <button class="filter-btn" data-filter="hardware">Hardware / IoT</button>
+            </div>
+
+            <div class="projects-container">
+                <div class="project-card glass-card ml-ai">
+                    <div class="project-img-wrapper">
+                        <img src="images/project1.png" alt="Karachi AQI Predictor" onerror="this.src='https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                    <div class="project-details">
+                        <h3>Karachi AQI Predictor</h3>
+                        <p>An automated machine learning forecasting pipeline executing training and feature store tracking runs via Hopsworks and GitHub Actions.</p>
+                        <span class="tech-tag">Python</span> <span class="tech-tag">Hopsworks</span>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card web-app">
+                    <div class="project-img-wrapper">
+                        <img src="images/project2.png" alt="Velocity PM Engine" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                    <div class="project-details">
+                        <h3>Velocity Tracker</h3>
+                        <p>A fast, lightweight Agile Kanban app built using Flask framework routing and relational SQLAlchemy components to eradicate management bloat.</p>
+                        <span class="tech-tag">Flask</span> <span class="tech-tag">SQLAlchemy</span>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card ml-ai web-app">
+                    <div class="project-img-wrapper">
+                        <img src="images/project3.png" alt="AI Study Buddy" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                    <div class="project-details">
+                        <h3>AI Study Buddy</h3>
+                        <p>An intelligent RAG application configured using LangChain and Streamlit views to parse and query local structural documentation fields.</p>
+                        <span class="tech-tag">LangChain</span> <span class="tech-tag">Streamlit</span>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card hardware">
+                    <div class="project-img-wrapper">
+                        <img src="images/project4.png" alt="IoT Access Controls" onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80'">
+                    </div>
+                    <div class="project-details">
+                        <h3>IoT Smart Access Layer</h3>
+                        <p>An embedded hardware automation layer configured using NodeMCU ESP8266 processors and integrated RFID sensors for local access logs.</p>
+                        <span class="tech-tag">NodeMCU</span> <span class="tech-tag">RFID</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="timeline-section glass-card reveal">
+            <div class="section-header">
+                <h2>Journey & Certifications</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - Present</span>
+                        <h3>BS Software Engineering</h3>
+                        <h4>Sindh Madressatul Islam University (SMIU)</h4>
+                        <p>Focusing deeply on structured system verification methods, core algorithms analysis, advanced database scaling, and agile project delivery modules.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - Present</span>
+                        <h3>Founder & Technical Lead</h3>
+                        <h4>Cortesa Labs</h4>
+                        <p>Directing engineering execution pathways for research-driven technological testing setups and validating secure web hosting environments.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">4+ Years Active</span>
+                        <h3>Technical Mentor & AI Instructor</h3>
+                        <h4>Academic Mentorship Ecosystems</h4>
+                        <p>Instructed and coached hundreds of technical aspirants through structural optimization systems, computer vision loops, and core data processing methodologies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section glass-card reveal">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+            <form class="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Abdul Basit">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="basit@cortesalabs.com">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Project Collaboration Setup">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message Details</label>
+                    <textarea id="message" rows="6" placeholder="Specify project requirements or query definitions..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Abdul Basit. Tailored under Advanced Laboratory Framework standards.</p>
+        <div class="footer-socials">
+            <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn Link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Mail Destination"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+
+    <button id="topBtn" title="Scroll Back To Top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

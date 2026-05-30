@@ -1,0 +1,666 @@
+/* ==========================================================================
+   Advanced UI Variables & Layout Foundations
+   ========================================================================== */
+:root {
+    --primary: #00adb5;          /* Modern Cyber Teal accent */
+    --primary-glow: rgba(0, 173, 181, 0.3);
+    --dark-bg: #141e30;          /* Deep base slate */
+    --gradient-end: #243b55;     /* Dark Navy slate end */
+    --text-white: #eeeeee;
+    --text-dim: #b2bec3;
+    --border-glass: rgba(255, 255, 255, 0.12);
+    --bg-glass: rgba(255, 255, 255, 0.04);
+    --shadow-premium: 0 12px 40px rgba(0, 0, 0, 0.25);
+    --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to right, var(--dark-bg), var(--gradient-end));
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif;
+    color: var(--text-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   1. Advanced Flexbox Navigation Bar
+   ========================================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(20, 30, 48, 0.85);
+    backdrop-filter: blur(15px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-glass);
+}
+
+.logo h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+
+.logo h2 span {
+    color: var(--primary);
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-dim);
+    font-weight: 500;
+    transition: var(--transition-smooth);
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: var(--primary);
+    background: rgba(0, 173, 181, 0.08);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   2. Modern Hero Section
+   ========================================================================== */
+.hero-section {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle at top right, rgba(0, 173, 181, 0.15), transparent 45%);
+}
+
+.hero-text h5 {
+    color: var(--primary);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 3.8rem;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: var(--primary);
+}
+
+.hero-text h3 {
+    font-size: 1.8rem;
+    color: var(--text-dim);
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.hero-text p {
+    max-width: 680px;
+    margin: 0 auto 35px auto;
+    font-size: 1.15rem;
+    color: var(--text-dim);
+}
+
+.hero-cta {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #111;
+    box-shadow: 0 4px 15px var(--primary-glow);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px var(--primary-glow);
+}
+
+.btn-secondary {
+    border: 2px solid var(--border-glass);
+    color: var(--text-white);
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: var(--border-glass);
+    transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   3. Glassmorphism Architectural Component
+   ========================================================================== */
+.glass-card {
+    background: var(--bg-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-glass);
+    border-radius: 20px;
+    padding: 45px;
+    margin-bottom: 50px;
+    box-shadow: var(--shadow-premium);
+}
+
+.section-header {
+    margin-bottom: 35px;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.underline {
+    width: 60px;
+    height: 4px;
+    background: var(--primary);
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+/* About Grid Layout */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-bio p {
+    margin-bottom: 15px;
+    color: var(--text-dim);
+    font-size: 1.1rem;
+}
+
+.about-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.highlight-item i {
+    color: var(--primary);
+    font-size: 1.3rem;
+}
+
+/* ==========================================================================
+   4. Advanced Progress Bars (Skills Section)
+   ========================================================================== */
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.progress {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, var(--primary), #00dfa2);
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 10px var(--primary-glow);
+}
+
+/* ==========================================================================
+   5. 2D Interactive CSS Grid Layout (Projects Section)
+   ========================================================================== */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.project-card {
+    padding: 0;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+/* Hover and Shadow Depth Effects */
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border-color: rgba(0, 173, 181, 0.4);
+}
+
+.project-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.project-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-smooth);
+}
+
+.project-card:hover .project-img-wrapper img {
+    transform: scale(1.08);
+}
+
+.project-details {
+    padding: 25px;
+}
+
+.project-details h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.project-details p {
+    font-size: 0.95rem;
+    color: var(--text-dim);
+    margin-bottom: 20px;
+}
+
+.tech-tag {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    color: var(--primary);
+    margin-right: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ==========================================================================
+   6. Academic Timeline Architecture
+   ========================================================================== */
+.timeline {
+    border-left: 3px solid var(--primary);
+    padding-left: 35px;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-dot {
+    width: 16px;
+    height: 16px;
+    background: var(--dark-bg);
+    border: 3px solid var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    left: -46px;
+    top: 5px;
+    box-shadow: 0 0 8px var(--primary);
+}
+
+.timeline-date {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.timeline-content h3 {
+    font-size: 1.4rem;
+    color: var(--text-white);
+}
+
+.timeline-content h4 {
+    font-size: 1.05rem;
+    color: var(--text-dim);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: var(--text-dim);
+}
+
+/* ==========================================================================
+   7. Premium Contact Form Engine
+   ========================================================================== */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: var(--text-white);
+}
+
+.form-group input, 
+.form-group textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-glass);
+    padding: 14px;
+    border-radius: 8px;
+    color: var(--text-white);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 12px rgba(0, 173, 181, 0.2);
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: #111;
+    border: none;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px var(--primary-glow);
+}
+
+/* ==========================================================================
+   8. Footer Layout
+   ========================================================================== */
+footer {
+    background: #0d1520;
+    padding: 40px;
+    text-align: center;
+    border-top: 1px solid var(--border-glass);
+    margin-top: 60px;
+}
+
+footer p {
+    color: var(--text-dim);
+    margin-bottom: 15px;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-socials a {
+    color: var(--text-dim);
+    font-size: 1.3rem;
+    transition: var(--transition-smooth);
+}
+
+.footer-socials a:hover {
+    color: var(--primary);
+}
+
+/* ==========================================================================
+   Additional Structural Styles for Advanced Phase 4 Elements
+   ========================================================================== */
+
+/* FEATURE 9: Loading Animation Preloader Style Definitions */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #141e30;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.preloader-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(0, 173, 181, 0.1);
+    border-top: 5px solid var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* FEATURE 2: Dark/Light Mode Theme Inversion Styling Parameters */
+body.dark-mode {
+    --dark-bg: #f1f5f9;
+    --gradient-end: #cbd5e1;
+    --text-white: #0f172a;
+    --text-dim: #475569;
+    --border-glass: rgba(15, 23, 42, 0.12);
+    --bg-glass: rgba(255, 255, 255, 0.65);
+    --shadow-premium: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+body.dark-mode .navbar {
+    background: rgba(241, 245, 249, 0.9);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+body.dark-mode .nav-links a {
+    color: #475569;
+}
+
+body.dark-mode .nav-links a:hover, 
+body.dark-mode .nav-links a.active {
+    color: #00adb5;
+    background: rgba(0, 173, 181, 0.1);
+}
+
+body.dark-mode .timeline-dot {
+    background: #f1f5f9;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background: rgba(15, 23, 42, 0.04);
+    color: #0f172a;
+    border: 1px solid rgba(15, 23, 42, 0.15);
+}
+
+body.dark-mode .form-group input:focus,
+body.dark-mode .form-group textarea:focus {
+    background: #ffffff;
+}
+
+body.dark-mode .tech-tag {
+    background: rgba(15, 23, 42, 0.05);
+    color: #00888f;
+}
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#theme-toggle {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-glass);
+    color: var(--primary);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition-smooth);
+}
+
+#theme-toggle:hover {
+    background: rgba(0, 173, 181, 0.15);
+    transform: scale(1.03);
+}
+
+/* FEATURE 3: Typing Cursor Animation Rule */
+.typing-text::after {
+    content: '|';
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* FEATURE 4: Scroll Reveal Invisible Target States */
+.reveal {
+    position: relative;
+    transform: translateY(60px);
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reveal.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* FEATURE 6: Category Filter Layout Element Styles */
+.filter-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-glass);
+    color: var(--text-white);
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: #111;
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px var(--primary-glow);
+}
+
+/* FEATURE 8: Scroll to Top Floating Action Control Element */
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--primary);
+    color: #111;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: none; /* Controlled interactively by js/script.js */
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0, 173, 181, 0.4);
+    transition: var(--transition-smooth);
+}
+
+#topBtn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 173, 181, 0.6);
+}
